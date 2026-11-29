@@ -91,11 +91,13 @@ A data analysis and time-series forecasting project investigating historical pop
 - Income-group population comparisons.
 - Focused analysis of the East Asia & Pacific region.
 - Time-series preparation and stationarity testing.
-- Development and evaluation of population forecasting models.
+- Training and testing dataset preparation.
+- Forecasting model development and evaluation.
 
 **Forecasting Objectives:**
-- Estimate East Asia & Pacific population levels for 2025, 2030, and 2035.
-- Investigate population trends in selected countries.
+- Forecast East Asia & Pacific population levels for 2025, 2030, and 2035.
+- Investigate historical population trends in selected countries.
+- Identify countries experiencing low population growth or population decline.
 - Evaluate forecasting performance using appropriate statistical metrics.
 
 **Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Statsmodels, and Scikit-learn.
