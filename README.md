@@ -24,36 +24,35 @@ My interests span software engineering, full-stack development, artificial intel
 
 ### Programming Languages
 
-
-\
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Frontend Development
 
-
-\
-
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 ### Backend Development
 
-
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 ### Data Science & Machine Learning
 
-
-
-
-
-
-\
-
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Statsmodels](https://img.shields.io/badge/Statsmodels-4051B5?style=for-the-badge&logo=python&logoColor=white)
 
 ### Development Tools
 
-
-
-\
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
@@ -101,12 +100,10 @@ A data analysis and forecasting project investigating global population trends u
 **Selected Forecasts — East Asia & Pacific**
 
 | Year | Projected Population |
-| ---- | -------------------: |
-| 2025 |         2.39 billion |
-| 2030 |         2.44 billion |
-| 2035 |         2.50 billion |
-
-**Project Status:** Completed
+|------|---------------------:|
+| 2025 | 2.39 billion |
+| 2030 | 2.44 billion |
+| 2035 | 2.50 billion |
 
 **Technologies:** Python, Pandas, NumPy, Matplotlib, Plotly, Statsmodels, Scikit-learn, Jupyter Notebook.
 
@@ -116,9 +113,11 @@ A data analysis and forecasting project investigating global population trends u
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=JulianArsh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=JulianArsh\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Statistics"/>   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=JulianArsh&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=JulianArsh\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/> \</p>
+![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=JulianArsh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=JulianArsh&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=JulianArsh\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JulianArsh&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Contribution Streak](https://streak-stats.demolab.com?user=JulianArsh&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -151,14 +150,12 @@ I'm always interested in connecting with developers, exchanging ideas, collabora
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=JulianArsh&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=JulianArsh\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile Views"/>
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=JulianArsh&label=Profile%20Views&color=blueviolet&style=flat)
 
-\<p align="center">
-&#x20; \<i>"Great things are built through curiosity, consistency, and continuous learning."\</i>
-\</p>
+<p align="center">
+  <i>"Great things are built through curiosity, consistency, and continuous learning."</i>
+</p>
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
-\</p>
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+</p>
