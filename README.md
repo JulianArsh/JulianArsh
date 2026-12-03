@@ -113,13 +113,13 @@ A data analysis and forecasting project investigating global population trends u
 
 ## 📊 GitHub Statistics
 
-![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=JulianArsh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![GitHub Statistics](https://github-stats-extended.vercel.app/api?username=JulianArsh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JulianArsh&layout=compact&theme=tokyonight&hide_border=true)
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=JulianArsh&layout=compact&theme=tokyonight&hide_border=true)
 
 ### 🔥 Contribution Streak
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JulianArsh&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=JulianArsh&theme=tokyonight&hide_border=true)
 
 ---
 
