@@ -117,7 +117,9 @@ A data analysis and forecasting project investigating global population trends u
 
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JulianArsh&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Contribution Streak](https://streak-stats.demolab.com?user=JulianArsh&theme=tokyonight&hide_border=true)
+### 🔥 Contribution Streak
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JulianArsh&theme=tokyonight&hide_border=true)
 
 ---
 
