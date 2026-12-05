@@ -1,21 +1,24 @@
 
-name: Update Recent Projects
+name: Update GitHub Profile
 
 on:
   schedule:
     - cron: "30 1 * * *"
+
   workflow_dispatch:
+
   push:
     branches:
       - main
     paths:
       - "scripts/update-projects.js"
+      - "scripts/update-activity.js"
 
 permissions:
   contents: write
 
 jobs:
-  update-projects:
+  update-profile:
     runs-on: ubuntu-latest
 
     steps:
@@ -27,15 +30,20 @@ jobs:
         with:
           node-version: 20
 
-      - name: Update README projects
+      - name: Update project showcase
         run: node scripts/update-projects.js
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit updated README
+      - name: Update recent activity
+        run: node scripts/update-activity.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit README updates
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --cached --quiet || git commit -m "Update recent GitHub projects"
+          git diff --cached --quiet || git commit -m "Update GitHub profile"
           git push
