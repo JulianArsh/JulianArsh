@@ -1,149 +1,206 @@
-👋 Hey, I'm Julian Arsh!
+<div align="center">
 
-💻 Aspiring Software Engineer | Full-Stack Developer | AI & Machine Learning Enthusiast
+# 👋 Hey, I'm Julian Arsh!
 
-I am a Computer Science student passionate about building impactful software, developing intelligent systems, and using technology to solve real-world problems.
+### 💻 Full-Stack Developer | Computer Science Student | AI & ML Enthusiast
 
-I enjoy exploring new technologies, working on practical projects, and continuously improving my software development skills.
+Building useful software, exploring intelligent systems, and turning ideas into real-world applications.
 
-""GitHub" (https://img.shields.io/badge/GitHub-JulianArsh-181717?style=for-the-badge&logo=github)" (https://github.com/JulianArsh)
-"Profile Views" (https://komarev.com/ghpvc/?username=JulianArsh&style=for-the-badge&color=7C3AED)
+<p>
+  <a href="https://github.com/JulianArsh">
+    <img src="https://img.shields.io/badge/GitHub-JulianArsh-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=JulianArsh&style=for-the-badge&color=7C3AED" alt="Profile Views">
+</p>
+
+</div>
 
 ---
 
-👨‍💻 About Me
+## 👨‍💻 About Me
 
 - 🎓 BSc Computer Science student at Dedan Kimathi University of Technology.
 - 💻 Interested in full-stack development and software engineering.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 📊 Interested in data science, predictive modelling, and data visualization.
-- 🌱 Constantly learning and experimenting with new technologies.
+- 📊 Interested in data science and predictive modelling.
+- 🌱 Always learning and experimenting with new technologies.
 - 🚀 Passionate about building solutions to real-world problems.
 
 ---
 
-🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
-Programming Languages
+### Languages
 
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"TypeScript" (https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-"PHP" (https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+</p>
 
-Frontend Development
+### Frontend Development
 
-"React" (https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-"Vue.js" (https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-"Next.js" (https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+</p>
 
-Backend & Data Science
+### Backend & Data Science
 
-"Node.js" (https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-"Laravel" (https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-"Pandas" (https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-"NumPy" (https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-"Scikit-learn" (https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-"Plotly" (https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly">
+</p>
 
-Development Tools
+### Tools
 
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-"Jupyter" (https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-"VS Code" (https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+</p>
 
 ---
 
-🚀 Featured Projects
+## 🚀 Featured Projects
 
-🏨 Hotel Booking Cancellation Prediction
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A machine learning project focused on predicting hotel booking cancellations using historical booking data.
+### 🏨 Hotel Booking Cancellation Prediction
 
-- Data preprocessing and feature engineering.
-- Machine learning model development.
-- Model evaluation and performance analysis.
-- Test Accuracy: 86.91%
-- ROC-AUC: 94.49%
+A machine learning project that predicts hotel booking cancellations using historical booking data.
 
-Technologies: Python, Pandas, NumPy, Scikit-learn.
+**Highlights**
+- Data preprocessing and feature engineering
+- Machine learning model development
+- Model evaluation and performance analysis
+- 86.91% test accuracy
+- 94.49% ROC-AUC
 
-""View Project" (https://img.shields.io/badge/Explore%20Project-7C3AED?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/JulianArsh/hotel-booking-cancellation-prediction)
+**Technologies**
 
-🌍 World Population Analysis & Forecasting
+Python · Pandas · NumPy · Scikit-learn
+
+<a href="https://github.com/JulianArsh/hotel-booking-cancellation-prediction">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Hotel Project">
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🌍 World Population Analysis & Forecasting
 
 An analytical project exploring global population trends and forecasting future population growth.
 
-- Historical population data analysis.
-- Data visualization and trend exploration.
-- ARIMA(1,2,1) forecasting model.
-- Population projections for East Asia and the Pacific.
+**Highlights**
+- Historical population data analysis
+- Data visualization and trend exploration
+- ARIMA(1,2,1) forecasting model
+- Population projections for East Asia and the Pacific
 
-Technologies: Python, Pandas, Plotly, Statsmodels.
+**Technologies**
 
-""View Project" (https://img.shields.io/badge/Explore%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting)
+Python · Pandas · Plotly · Statsmodels
 
----
+<a href="https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Population Project">
+</a>
 
-📊 GitHub Analytics
-
-GitHub Overview
-
-"GitHub Overview" (./profile-cards/overview.light.svg)
-
-Languages & Contributions
-
-"Languages" (./profile-cards/languages.light.svg)
-
-"Contributions" (./profile-cards/contributions.light.svg)
-
-🔥 Contribution Streak
-
-"GitHub Streak" (./profile/streak.svg)
+</td>
+</tr>
+</table>
 
 ---
 
-🚀 Recently Updated Repositories
+## 📊 GitHub Analytics
 
-<!-- PROJECTS:START -->Projects will appear here automatically.
+<div align="center">
 
-<!-- PROJECTS:END -->---
+### GitHub Overview
 
-⚡ Recent GitHub Activity
+<img src="./profile-cards/overview.dark.svg" width="100%" alt="GitHub Overview">
 
-<!-- ACTIVITY:START -->Recent activity will appear here automatically.
+### Languages
 
-<!-- ACTIVITY:END -->---
+<img src="./profile-cards/languages.dark.svg" width="49%" alt="Language Statistics">
 
-💻 Technologies Across My Repositories
+### Contributions
 
-<!-- TECH:START -->Technology statistics will appear here automatically.
+<img src="./profile-cards/contributions.dark.svg" width="49%" alt="Contribution Statistics">
 
-<!-- TECH:END -->---
+### 🔥 Contribution Streak
 
-🎯 Current Interests
+<img src="./profile/streak.svg" width="100%" alt="GitHub Contribution Streak">
+
+</div>
+
+---
+
+## 🚀 Recently Updated Repositories
+
+<!-- PROJECTS:START -->
+
+_Projects will appear here automatically._
+
+<!-- PROJECTS:END -->
+
+---
+
+## ⚡ Recent GitHub Activity
+
+<!-- ACTIVITY:START -->
+
+_Recent activity will appear here automatically._
+
+<!-- ACTIVITY:END -->
+
+---
+
+## 💻 Technologies Across My Repositories
+
+<!-- TECH:START -->
+
+_Technology statistics will appear here automatically._
+
+<!-- TECH:END -->
+
+---
+
+## 🎯 Current Focus
 
 - Building modern full-stack applications.
-- Exploring artificial intelligence and machine learning.
+- Exploring Artificial Intelligence and Machine Learning.
 - Developing data-driven applications.
-- Improving software architecture and problem-solving skills.
-- Collaborating on meaningful technology projects.
+- Improving software architecture and problem-solving.
+- Creating projects that solve real-world problems.
 
 ---
 
-🤝 Let's Connect
+## 🤝 Let's Connect
 
-I'm always interested in learning, collaborating, and building something meaningful.
+<div align="center">
 
-""GitHub" (https://img.shields.io/badge/GitHub-JulianArsh-181717?style=for-the-badge&logo=github)" (https://github.com/JulianArsh)
+Interested in collaborating, learning, or building something meaningful?
 
----
+<a href="https://github.com/JulianArsh">
+  <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" alt="Follow me on GitHub">
+</a>
 
-<p align="center">
-  <i>"Building today, learning every day, and creating for tomorrow."</i>
-</p><p align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-</p>
+<br><br>
+
+<i>"Building today, learning every day, and creating for tomorrow."</i>
+
+### ⭐ Thanks for visiting my profile!
+
+</div>
