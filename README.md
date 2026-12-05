@@ -119,7 +119,7 @@ A data analysis and forecasting project investigating global population trends u
 
 ### 🔥 Contribution Streak
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=JulianArsh&theme=tokyonight&hide_border=true)
+![GitHub Streak](./profile/streak.svg)
 
 ---
 
