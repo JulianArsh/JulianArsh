@@ -221,3 +221,13 @@ Historical analysis of baseball strikeout trends and San Francisco Giants perfor
 - 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
 
 <!-- ACTIVITY:END -->
+
+---
+
+## 🛠️ Technologies Across My Repositories
+
+<!-- TECH:START -->
+
+_Technology statistics will appear here automatically._
+
+<!-- TECH:END -->
