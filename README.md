@@ -179,6 +179,28 @@ I'm always interested in connecting with developers, exchanging ideas, collabora
 
 <!-- PROJECTS:START -->
 
-_Projects will appear here automatically._
+### [vela-ai](https://github.com/JulianArsh/vela-ai)
+Vela AI – Personal AI Assistant
+**Language:** TypeScript · **⭐ Stars:** 0 · **Updated:** 2026-11-30
+
+### [World-Population-Analysis-and-Forecasting](https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting)
+An exploratory data analysis and time-series forecasting project examining global population trends, regional growth patterns, and future population projections for East Asia & Pacific.
+**Language:** Jupyter Notebook · **⭐ Stars:** 0 · **Updated:** 2026-11-28
+
+### [hotel-booking-cancellation-prediction](https://github.com/JulianArsh/hotel-booking-cancellation-prediction)
+Machine learning project predicting hotel booking cancellations using Decision Tree and Random Forest classifiers.
+**Language:** Jupyter Notebook · **⭐ Stars:** 0 · **Updated:** 2026-11-27
+
+### [extract-emails-and-phone-numbers](https://github.com/JulianArsh/extract-emails-and-phone-numbers)
+Python NLP project for extracting, cleaning, analysing, and validating email addresses and phone numbers using regular expressions
+**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
+
+### [Netflix-Movie-Data-Network](https://github.com/JulianArsh/Netflix-Movie-Data-Network)
+A Python-based network analysis project exploring actor–director collaborations across Netflix titles. Uses Pandas, NetworkX and Matplotlib to uncover recurring partnerships, influential contributors and collaboration patterns across decades.
+**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
+
+### [baseball-strikeout-analysis](https://github.com/JulianArsh/baseball-strikeout-analysis)
+Historical analysis of baseball strikeout trends and San Francisco Giants performance using Python.
+**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
 
 <!-- PROJECTS:END -->
