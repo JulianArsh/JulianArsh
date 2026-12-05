@@ -172,3 +172,13 @@ I'm always interested in connecting with developers, exchanging ideas, collabora
 <p align="center">
   ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
 </p>
+
+---
+
+## 🚀 Recently Updated Repositories
+
+<!-- PROJECTS:START -->
+
+_Projects will appear here automatically._
+
+<!-- PROJECTS:END -->
