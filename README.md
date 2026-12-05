@@ -1,242 +1,149 @@
-# 👋 Hey, I'm Julian Arsh!
+👋 Hey, I'm Julian Arsh!
 
-### 💻 Aspiring Software Engineer | Full-Stack Developer | AI & Machine Learning Enthusiast
+💻 Aspiring Software Engineer | Full-Stack Developer | AI & Machine Learning Enthusiast
 
-I am a Computer Science student passionate about building impactful software, developing intelligent systems, and applying technology to solve real-world problems.
+I am a Computer Science student passionate about building impactful software, developing intelligent systems, and using technology to solve real-world problems.
 
-My interests span software engineering, full-stack development, artificial intelligence, machine learning, and data science. I enjoy turning ideas into practical applications, exploring new technologies, and continuously strengthening my technical and problem-solving skills.
+I enjoy exploring new technologies, working on practical projects, and continuously improving my software development skills.
 
----
-
-## 🚀 About Me
-
-- 🎓 Computer Science student focused on software engineering and emerging technologies.
-- 💻 Interested in designing and developing full-stack web applications.
-- 🤖 Exploring Artificial Intelligence, Machine Learning, and predictive modelling.
-- 📊 Interested in data analysis, statistical modelling, and extracting meaningful insights from data.
-- 🛠️ Enjoy building practical projects that combine programming, data, and problem-solving.
-- 🌱 Continuously learning and expanding my technical skill set.
-- 🤝 Open to collaboration, internships, open-source contributions, and software development opportunities.
+""GitHub" (https://img.shields.io/badge/GitHub-JulianArsh-181717?style=for-the-badge&logo=github)" (https://github.com/JulianArsh)
+"Profile Views" (https://komarev.com/ghpvc/?username=JulianArsh&style=for-the-badge&color=7C3AED)
 
 ---
 
-## 🛠️ Tech Stack & Tools
+👨‍💻 About Me
 
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Frontend Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-### Backend Development
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### Data Science & Machine Learning
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Statsmodels](https://img.shields.io/badge/Statsmodels-4051B5?style=for-the-badge&logo=python&logoColor=white)
-
-### Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+- 🎓 BSc Computer Science student at Dedan Kimathi University of Technology.
+- 💻 Interested in full-stack development and software engineering.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📊 Interested in data science, predictive modelling, and data visualization.
+- 🌱 Constantly learning and experimenting with new technologies.
+- 🚀 Passionate about building solutions to real-world problems.
 
 ---
 
-## 📌 Featured Projects
+🛠️ Technologies & Tools
 
-### 🏨 1. Hotel Booking Cancellation Prediction
+Programming Languages
 
-**Machine Learning | Classification | Predictive Analytics**
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+"TypeScript" (https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+"PHP" (https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-A machine learning project focused on predicting hotel booking cancellations using historical booking data. The project explores booking characteristics and customer-related factors to identify patterns associated with cancellation behaviour.
+Frontend Development
 
-**Key Highlights**
+"React" (https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+"Vue.js" (https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+"Next.js" (https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-- Conducted exploratory data analysis and data quality assessment.
-- Developed two prediction scenarios: booking-time and pre-arrival.
-- Implemented feature engineering and preprocessing pipelines.
-- Trained and evaluated Decision Tree and Random Forest classifiers.
-- Applied stratified cross-validation and hyperparameter optimisation.
-- Evaluated performance using Accuracy, Precision, Recall, F1-score, ROC-AUC, and Average Precision.
-- Achieved **86.91% test accuracy** and **94.49% ROC-AUC** with the pre-arrival Random Forest model.
+Backend & Data Science
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Jupyter Notebook.
+"Node.js" (https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+"Laravel" (https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+"Pandas" (https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+"NumPy" (https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+"Scikit-learn" (https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+"Plotly" (https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
-🔗 [**View Repository**](https://github.com/JulianArsh/hotel-booking-cancellation-prediction)
+Development Tools
 
----
-
-### 🌍 2. World Population Analysis and Forecasting
-
-**Data Analysis | Time-Series Analysis | Population Forecasting**
-
-A data analysis and forecasting project investigating global population trends using historical population data from 1960 to 2020. The project examines population growth across countries, geographical regions, and income groups, with additional time-series forecasting for East Asia & Pacific.
-
-**Key Highlights**
-
-- Cleaned and integrated historical population and country metadata datasets.
-- Investigated global population growth and country-level trends.
-- Compared demographic patterns across geographical regions and income groups.
-- Identified countries and regions with notable population growth.
-- Developed geographical and interactive population visualisations.
-- Conducted time-series analysis and stationarity assessment.
-- Developed and evaluated an ARIMA(1,2,1) forecasting model for East Asia & Pacific.
-- Generated population projections for 2025, 2030, and 2035.
-
-**Selected Forecasts — East Asia & Pacific**
-
-| Year | Projected Population |
-|------|---------------------:|
-| 2025 | 2.39 billion |
-| 2030 | 2.44 billion |
-| 2035 | 2.50 billion |
-
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Plotly, Statsmodels, Scikit-learn, Jupyter Notebook.
-
-🔗 [**View Repository**](https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting)
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+"Jupyter" (https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+"VS Code" (https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 📊 GitHub Statistics
+🚀 Featured Projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-cards/overview.dark.svg">
-  <img alt="GitHub Overview" src="./profile-cards/overview.light.svg" width="100%">
-</picture>
+🏨 Hotel Booking Cancellation Prediction
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-cards/languages.dark.svg">
-  <img alt="Top Languages" src="./profile-cards/languages.light.svg" width="100%">
-</picture>
+A machine learning project focused on predicting hotel booking cancellations using historical booking data.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-cards/contributions.dark.svg">
-  <img alt="GitHub Contributions and Streak" src="./profile-cards/contributions.light.svg" width="100%">
-</picture>
+- Data preprocessing and feature engineering.
+- Machine learning model development.
+- Model evaluation and performance analysis.
+- Test Accuracy: 86.91%
+- ROC-AUC: 94.49%
 
-### 🔥 Contribution Streak
+Technologies: Python, Pandas, NumPy, Scikit-learn.
 
-![GitHub Streak](./profile/streak.svg)
+""View Project" (https://img.shields.io/badge/Explore%20Project-7C3AED?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/JulianArsh/hotel-booking-cancellation-prediction)
 
----
+🌍 World Population Analysis & Forecasting
 
-## 🎯 Current Focus
+An analytical project exploring global population trends and forecasting future population growth.
 
-- Building and improving full-stack web applications.
-- Strengthening software engineering and Python programming skills.
-- Exploring machine learning algorithms and predictive modelling.
-- Developing practical data analysis and forecasting projects.
-- Improving application architecture, problem-solving, and technical documentation.
-- Expanding knowledge of modern development technologies.
+- Historical population data analysis.
+- Data visualization and trend exploration.
+- ARIMA(1,2,1) forecasting model.
+- Population projections for East Asia and the Pacific.
+
+Technologies: Python, Pandas, Plotly, Statsmodels.
+
+""View Project" (https://img.shields.io/badge/Explore%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting)
 
 ---
 
-## 🚀 Goals
+📊 GitHub Analytics
 
-- Build high-quality software applications that address real-world challenges.
-- Develop deeper expertise in full-stack software engineering.
-- Expand knowledge and practical experience in Artificial Intelligence and Machine Learning.
-- Contribute to open-source projects and developer communities.
-- Collaborate with other developers and gain professional industry experience.
+GitHub Overview
+
+"GitHub Overview" (./profile-cards/overview.light.svg)
+
+Languages & Contributions
+
+"Languages" (./profile-cards/languages.light.svg)
+
+"Contributions" (./profile-cards/contributions.light.svg)
+
+🔥 Contribution Streak
+
+"GitHub Streak" (./profile/streak.svg)
 
 ---
 
-## 🤝 Let's Connect
+🚀 Recently Updated Repositories
 
-I'm always interested in connecting with developers, exchanging ideas, collaborating on interesting projects, and exploring opportunities to grow professionally.
+<!-- PROJECTS:START -->Projects will appear here automatically.
 
-- 💻 **GitHub:** [@JulianArsh](https://github.com/JulianArsh)
+<!-- PROJECTS:END -->---
+
+⚡ Recent GitHub Activity
+
+<!-- ACTIVITY:START -->Recent activity will appear here automatically.
+
+<!-- ACTIVITY:END -->---
+
+💻 Technologies Across My Repositories
+
+<!-- TECH:START -->Technology statistics will appear here automatically.
+
+<!-- TECH:END -->---
+
+🎯 Current Interests
+
+- Building modern full-stack applications.
+- Exploring artificial intelligence and machine learning.
+- Developing data-driven applications.
+- Improving software architecture and problem-solving skills.
+- Collaborating on meaningful technology projects.
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=JulianArsh&label=Profile%20Views&color=blueviolet&style=flat)
+🤝 Let's Connect
+
+I'm always interested in learning, collaborating, and building something meaningful.
+
+""GitHub" (https://img.shields.io/badge/GitHub-JulianArsh-181717?style=for-the-badge&logo=github)" (https://github.com/JulianArsh)
+
+---
 
 <p align="center">
-  <i>"Great things are built through curiosity, consistency, and continuous learning."</i>
+  <i>"Building today, learning every day, and creating for tomorrow."</i>
+</p><p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
 </p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
-</p>
-
----
-
-## 🚀 Recently Updated Repositories
-
-<!-- PROJECTS:START -->
-
-### [vela-ai](https://github.com/JulianArsh/vela-ai)
-Vela AI – Personal AI Assistant
-**Language:** TypeScript · **⭐ Stars:** 0 · **Updated:** 2026-11-30
-
-### [World-Population-Analysis-and-Forecasting](https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting)
-An exploratory data analysis and time-series forecasting project examining global population trends, regional growth patterns, and future population projections for East Asia & Pacific.
-**Language:** Jupyter Notebook · **⭐ Stars:** 0 · **Updated:** 2026-11-28
-
-### [hotel-booking-cancellation-prediction](https://github.com/JulianArsh/hotel-booking-cancellation-prediction)
-Machine learning project predicting hotel booking cancellations using Decision Tree and Random Forest classifiers.
-**Language:** Jupyter Notebook · **⭐ Stars:** 0 · **Updated:** 2026-11-27
-
-### [extract-emails-and-phone-numbers](https://github.com/JulianArsh/extract-emails-and-phone-numbers)
-Python NLP project for extracting, cleaning, analysing, and validating email addresses and phone numbers using regular expressions
-**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
-
-### [Netflix-Movie-Data-Network](https://github.com/JulianArsh/Netflix-Movie-Data-Network)
-A Python-based network analysis project exploring actor–director collaborations across Netflix titles. Uses Pandas, NetworkX and Matplotlib to uncover recurring partnerships, influential contributors and collaboration patterns across decades.
-**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
-
-### [baseball-strikeout-analysis](https://github.com/JulianArsh/baseball-strikeout-analysis)
-Historical analysis of baseball strikeout trends and San Francisco Giants performance using Python.
-**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
-
-<!-- PROJECTS:END -->
-
----
-
-## ⚡ Recent GitHub Activity
-
-<!-- ACTIVITY:START -->
-
-- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
-- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
-- 🔀 merged pull request [#1 Pull request](https://github.com/JulianArsh/codecrafters-shell-javascript) in [JulianArsh/codecrafters-shell-javascript](https://github.com/JulianArsh/codecrafters-shell-javascript)
-- 🔀 opened pull request [#1 Pull request](https://github.com/JulianArsh/codecrafters-shell-javascript) in [JulianArsh/codecrafters-shell-javascript](https://github.com/JulianArsh/codecrafters-shell-javascript)
-- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
-- 💻 Pushed 1 commit(s) to [JulianArsh/vela-ai](https://github.com/JulianArsh/vela-ai)
-- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
-- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
-
-<!-- ACTIVITY:END -->
-
----
-
-## 🛠️ Technologies Across My Repositories
-
-<!-- TECH:START -->
-
-- **Jupyter Notebook** — 78.7% `████████████████░░░░`
-- **Vue** — 8.5% `██░░░░░░░░░░░░░░░░░░`
-- **TypeScript** — 5.4% `█░░░░░░░░░░░░░░░░░░░`
-- **PHP** — 3.6% `█░░░░░░░░░░░░░░░░░░░`
-- **JavaScript** — 3.0% `█░░░░░░░░░░░░░░░░░░░`
-- **CSS** — 0.7% `░░░░░░░░░░░░░░░░░░░░`
-- **HTML** — 0.1% `░░░░░░░░░░░░░░░░░░░░`
-- **Blade** — 0.1% `░░░░░░░░░░░░░░░░░░░░`
-- **Shell** — 0.0% `░░░░░░░░░░░░░░░░░░░░`
-- **Procfile** — 0.0% `░░░░░░░░░░░░░░░░░░░░`
-
-<!-- TECH:END -->
