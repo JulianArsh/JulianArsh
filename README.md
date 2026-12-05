@@ -228,6 +228,15 @@ Historical analysis of baseball strikeout trends and San Francisco Giants perfor
 
 <!-- TECH:START -->
 
-_Technology statistics will appear here automatically._
+- **Jupyter Notebook** — 78.7% `████████████████░░░░`
+- **Vue** — 8.5% `██░░░░░░░░░░░░░░░░░░`
+- **TypeScript** — 5.4% `█░░░░░░░░░░░░░░░░░░░`
+- **PHP** — 3.6% `█░░░░░░░░░░░░░░░░░░░`
+- **JavaScript** — 3.0% `█░░░░░░░░░░░░░░░░░░░`
+- **CSS** — 0.7% `░░░░░░░░░░░░░░░░░░░░`
+- **HTML** — 0.1% `░░░░░░░░░░░░░░░░░░░░`
+- **Blade** — 0.1% `░░░░░░░░░░░░░░░░░░░░`
+- **Shell** — 0.0% `░░░░░░░░░░░░░░░░░░░░`
+- **Procfile** — 0.0% `░░░░░░░░░░░░░░░░░░░░`
 
 <!-- TECH:END -->
