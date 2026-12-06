@@ -151,7 +151,29 @@ Python · Pandas · Plotly · Statsmodels
 
 <!-- PROJECTS:START -->
 
-_Projects will appear here automatically._
+### [vela-ai](https://github.com/JulianArsh/vela-ai)
+Vela AI – Personal AI Assistant
+**Language:** TypeScript · **⭐ Stars:** 0 · **Updated:** 2026-11-30
+
+### [World-Population-Analysis-and-Forecasting](https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting)
+An exploratory data analysis and time-series forecasting project examining global population trends, regional growth patterns, and future population projections for East Asia & Pacific.
+**Language:** Jupyter Notebook · **⭐ Stars:** 0 · **Updated:** 2026-11-28
+
+### [hotel-booking-cancellation-prediction](https://github.com/JulianArsh/hotel-booking-cancellation-prediction)
+Machine learning project predicting hotel booking cancellations using Decision Tree and Random Forest classifiers.
+**Language:** Jupyter Notebook · **⭐ Stars:** 0 · **Updated:** 2026-11-27
+
+### [extract-emails-and-phone-numbers](https://github.com/JulianArsh/extract-emails-and-phone-numbers)
+Python NLP project for extracting, cleaning, analysing, and validating email addresses and phone numbers using regular expressions
+**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
+
+### [Netflix-Movie-Data-Network](https://github.com/JulianArsh/Netflix-Movie-Data-Network)
+A Python-based network analysis project exploring actor–director collaborations across Netflix titles. Uses Pandas, NetworkX and Matplotlib to uncover recurring partnerships, influential contributors and collaboration patterns across decades.
+**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
+
+### [baseball-strikeout-analysis](https://github.com/JulianArsh/baseball-strikeout-analysis)
+Historical analysis of baseball strikeout trends and San Francisco Giants performance using Python.
+**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
 
 <!-- PROJECTS:END -->
 
@@ -161,7 +183,14 @@ _Projects will appear here automatically._
 
 <!-- ACTIVITY:START -->
 
-_Recent activity will appear here automatically._
+- 💻 Pushed 1 commit(s) to [JulianArsh/codecrafters-shell-javascript](https://github.com/JulianArsh/codecrafters-shell-javascript)
+- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
+- ✨ Created branch **docs/readme-local-usage** in [JulianArsh/codecrafters-shell-javascript](https://github.com/JulianArsh/codecrafters-shell-javascript)
+- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
+- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
+- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
+- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
+- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
 
 <!-- ACTIVITY:END -->
 
@@ -171,7 +200,16 @@ _Recent activity will appear here automatically._
 
 <!-- TECH:START -->
 
-_Technology statistics will appear here automatically._
+- **Jupyter Notebook** — 78.7% `████████████████░░░░`
+- **Vue** — 8.5% `██░░░░░░░░░░░░░░░░░░`
+- **TypeScript** — 5.4% `█░░░░░░░░░░░░░░░░░░░`
+- **PHP** — 3.6% `█░░░░░░░░░░░░░░░░░░░`
+- **JavaScript** — 3.0% `█░░░░░░░░░░░░░░░░░░░`
+- **CSS** — 0.7% `░░░░░░░░░░░░░░░░░░░░`
+- **HTML** — 0.1% `░░░░░░░░░░░░░░░░░░░░`
+- **Blade** — 0.1% `░░░░░░░░░░░░░░░░░░░░`
+- **Shell** — 0.0% `░░░░░░░░░░░░░░░░░░░░`
+- **Procfile** — 0.0% `░░░░░░░░░░░░░░░░░░░░`
 
 <!-- TECH:END -->
 
