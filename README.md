@@ -1,244 +1,195 @@
-<div align="center">
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:160B07,25:2B150D,55:63351F,80:A86637,100:E3AC69&text=Julian%20Wanjiru&fontColor=FFF1DF&fontSize= sixty&fontAlignY=40&desc=Building%20ideas%20into%20software.&descAlignY=62&descSize=21" width="100%" alt="Julian Wanjiru">SOFTWARE ENGINEER · DEVELOPER · CREATOR
 
-# 👋 Hey, I'm Julian Arsh!
+Full-Stack Development · AI & Machine Learning · Data Science
 
-### 💻 Full-Stack Developer | Computer Science Student | AI & ML Enthusiast
+<a href="https://github.com/JulianArsh"><img src="https://img.shields.io/badge/GitHub-JulianArsh-3B2115?style=for-the-badge&logo=github&logoColor=FFF1DF" alt="GitHub"></a>
+<img src="https://komarev.com/ghpvc/?username=JulianArsh&style=for-the-badge&color=A96B3D&label=PROFILE+VIEWS" alt="Profile views">
 
-Building useful software, exploring intelligent systems, and turning ideas into real-world applications.
-
-<p>
-  <a href="https://github.com/JulianArsh">
-    <img src="https://img.shields.io/badge/GitHub-JulianArsh-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=JulianArsh&style=for-the-badge&color=7C3AED" alt="Profile Views">
-</p>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 BSc Computer Science student at Dedan Kimathi University of Technology.
-- 💻 Interested in full-stack development and software engineering.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 📊 Interested in data science and predictive modelling.
-- 🌱 Always learning and experimenting with new technologies.
-- 🚀 Passionate about building solutions to real-world problems.
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-</p>
-
-### Frontend Development
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-</p>
-
-### Backend & Data Science
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly">
-</p>
-
-### Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
-</p>
-
----
-
-## 🚀 Featured Projects
+</div>---
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="43%" valign="top" bgcolor="#FFF0DC">👩🏽‍💻 About Me
 
-### 🏨 Hotel Booking Cancellation Prediction
+BSc Computer Science student at Dedan Kimathi University of Technology. I'm passionate about full-stack development, Artificial Intelligence, and using technology to solve real-world problems.
 
-A machine learning project that predicts hotel booking cancellations using historical booking data.
-
-**Highlights**
-- Data preprocessing and feature engineering
-- Machine learning model development
-- Model evaluation and performance analysis
-- 86.91% test accuracy
-- 94.49% ROC-AUC
-
-**Technologies**
-
-Python · Pandas · NumPy · Scikit-learn
-
-<a href="https://github.com/JulianArsh/hotel-booking-cancellation-prediction">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Hotel Project">
-</a>
+- 🧠 Exploring AI and Machine Learning
+- 📊 Interested in Data Science and Analytics
+- 💡 Always learning and building cool projects
+- 🤝 Open to collaboration
 
 </td>
-<td width="50%" valign="top">
+<td width="57%" valign="top" bgcolor="#FFF0DC">🛠️ Tech Stack
 
-### 🌍 World Population Analysis & Forecasting
+Languages
 
-An analytical project exploring global population trends and forecasting future population growth.
+"Python" (https://img.shields.io/badge/Python-F2D9A0?style=flat-square&logo=python&logoColor=4B2E1F)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F2D9A0?style=flat-square&logo=javascript&logoColor=4B2E1F)
+"TypeScript" (https://img.shields.io/badge/TypeScript-F2D9A0?style=flat-square&logo=typescript&logoColor=4B2E1F)
+"PHP" (https://img.shields.io/badge/PHP-F2D9A0?style=flat-square&logo=php&logoColor=4B2E1F)
 
-**Highlights**
-- Historical population data analysis
-- Data visualization and trend exploration
-- ARIMA(1,2,1) forecasting model
-- Population projections for East Asia and the Pacific
+Frontend Development
 
-**Technologies**
+"React" (https://img.shields.io/badge/React-F2D9A0?style=flat-square&logo=react&logoColor=4B2E1F)
+"Vue.js" (https://img.shields.io/badge/Vue.js-F2D9A0?style=flat-square&logo=vuedotjs&logoColor=4B2E1F)
+"Next.js" (https://img.shields.io/badge/Next.js-F2D9A0?style=flat-square&logo=nextdotjs&logoColor=4B2E1F)
+"HTML5" (https://img.shields.io/badge/HTML5-F2D9A0?style=flat-square&logo=html5&logoColor=4B2E1F)
+"CSS3" (https://img.shields.io/badge/CSS3-F2D9A0?style=flat-square&logo=css3&logoColor=4B2E1F)
 
-Python · Pandas · Plotly · Statsmodels
+Backend & Data Science
 
-<a href="https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Population Project">
-</a>
+"Node.js" (https://img.shields.io/badge/Node.js-F2D9A0?style=flat-square&logo=nodedotjs&logoColor=4B2E1F)
+"Laravel" (https://img.shields.io/badge/Laravel-F2D9A0?style=flat-square&logo=laravel&logoColor=4B2E1F)
+"Pandas" (https://img.shields.io/badge/Pandas-F2D9A0?style=flat-square&logo=pandas&logoColor=4B2E1F)
+"NumPy" (https://img.shields.io/badge/NumPy-F2D9A0?style=flat-square&logo=numpy&logoColor=4B2E1F)
+"Scikit-learn" (https://img.shields.io/badge/Scikit--learn-F2D9A0?style=flat-square&logo=scikitlearn&logoColor=4B2E1F)
+"Plotly" (https://img.shields.io/badge/Plotly-F2D9A0?style=flat-square&logo=plotly&logoColor=4B2E1F)
+
+Tools
+
+"Git" (https://img.shields.io/badge/Git-F2D9A0?style=flat-square&logo=git&logoColor=4B2E1F)
+"GitHub" (https://img.shields.io/badge/GitHub-F2D9A0?style=flat-square&logo=github&logoColor=4B2E1F)
+"Jupyter" (https://img.shields.io/badge/Jupyter-F2D9A0?style=flat-square&logo=jupyter&logoColor=4B2E1F)
+"VS Code" (https://img.shields.io/badge/VS_Code-F2D9A0?style=flat-square&logo=visualstudiocode&logoColor=4B2E1F)
 
 </td>
 </tr>
-</table>
+</table>---
 
----
+🚀 Featured Projects
 
-## 📊 GitHub Analytics
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/JulianArsh/hotel-booking-cancellation-prediction">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=JulianArsh&repo=hotel-booking-cancellation-prediction&theme=gruvbox&hide_border=true&bg_color=21130D&title_color=E7B477&text_color=F5E7D5&icon_color=C58A4B" width="100%" alt="Hotel Booking Cancellation Prediction">
+</a>🏨 Hotel Booking Cancellation Prediction
 
-<div align="center">
+A machine learning project that predicts hotel booking cancellations using historical booking data.
 
-### GitHub Overview
+- ✅ 86.91% test accuracy
+- ✅ 94.49% ROC-AUC
 
-<img src="./profile-cards/overview.dark.svg" width="100%" alt="GitHub Overview">
+"Python" (https://img.shields.io/badge/Python-C58A4B?style=flat-square&logo=python&logoColor=white)
+"Pandas" (https://img.shields.io/badge/Pandas-6D4430?style=flat-square&logo=pandas&logoColor=white)
+"Scikit-learn" (https://img.shields.io/badge/Scikit--learn-6D4430?style=flat-square&logo=scikitlearn&logoColor=white)
 
-### Languages
+<a href="https://github.com/JulianArsh/hotel-booking-cancellation-prediction"><img src="https://img.shields.io/badge/VIEW_PROJECT-9A5B32?style=for-the-badge&logo=github&logoColor=white" alt="View project"></a>
 
-<img src="./profile-cards/languages.dark.svg" width="49%" alt="Language Statistics">
+</td>
+<td width="50%" valign="top"><a href="https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=JulianArsh&repo=World-Population-Analysis-and-Forecasting&theme=gruvbox&hide_border=true&bg_color=21130D&title_color=E7B477&text_color=F5E7D5&icon_color=C58A4B" width="100%" alt="World Population Analysis and Forecasting">
+</a>🌍 World Population Analysis & Forecasting
 
-### Contributions
+Exploring global population trends and forecasting future growth patterns.
 
-<img src="./profile-cards/contributions.dark.svg" width="49%" alt="Contribution Statistics">
+- ✅ ARIMA(1,2,1) forecasting model
+- ✅ Projections for East Asia & Pacific
 
-### 🔥 Contribution Streak
+"Python" (https://img.shields.io/badge/Python-C58A4B?style=flat-square&logo=python&logoColor=white)
+"Pandas" (https://img.shields.io/badge/Pandas-6D4430?style=flat-square&logo=pandas&logoColor=white)
+"Plotly" (https://img.shields.io/badge/Plotly-6D4430?style=flat-square&logo=plotly&logoColor=white)
 
-<img src="./profile/streak.svg" width="100%" alt="GitHub Contribution Streak">
+<a href="https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting"><img src="https://img.shields.io/badge/VIEW_PROJECT-9A5B32?style=for-the-badge&logo=github&logoColor=white" alt="View project"></a>
 
-</div>
+</td>
+</tr>
+</table>---
 
----
+📊 GitHub Analytics
 
-## 🚀 Recently Updated Repositories
+<table>
+<tr>
+<td width="50%" valign="top" bgcolor="#21130D">🐙 GitHub Overview
 
-<!-- PROJECTS:START -->
+<img src="./profile-cards/overview.dark.svg" width="100%" alt="GitHub overview"></td>
+<td width="50%" valign="top" bgcolor="#21130D">🔥 Contribution Streak
 
-### [vela-ai](https://github.com/JulianArsh/vela-ai)
+<img src="./profile/streak.svg" width="100%" alt="GitHub contribution streak"></td>
+</tr>
+<tr>
+<td width="50%" valign="top" bgcolor="#21130D">📚 Languages
+
+<img src="./profile-cards/languages.dark.svg" width="100%" alt="Language statistics"></td>
+<td width="50%" valign="top" bgcolor="#21130D">📈 Contribution Activity
+
+<img src="./profile-cards/contributions.dark.svg" width="100%" alt="Contribution activity"></td>
+</tr>
+</table>---
+
+🚀 Recently Updated Repositories
+
+<!-- PROJECTS:START -->"vela-ai" (https://github.com/JulianArsh/vela-ai)
+
 Vela AI – Personal AI Assistant
-**Language:** TypeScript · **⭐ Stars:** 0 · **Updated:** 2026-11-30
+Language: TypeScript · ⭐ Stars: 0 · Updated: 2026-11-30
 
-### [World-Population-Analysis-and-Forecasting](https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting)
+"World-Population-Analysis-and-Forecasting" (https://github.com/JulianArsh/World-Population-Analysis-and-Forecasting)
+
 An exploratory data analysis and time-series forecasting project examining global population trends, regional growth patterns, and future population projections for East Asia & Pacific.
-**Language:** Jupyter Notebook · **⭐ Stars:** 0 · **Updated:** 2026-11-28
+Language: Jupyter Notebook · ⭐ Stars: 0 · Updated: 2026-11-28
 
-### [hotel-booking-cancellation-prediction](https://github.com/JulianArsh/hotel-booking-cancellation-prediction)
+"hotel-booking-cancellation-prediction" (https://github.com/JulianArsh/hotel-booking-cancellation-prediction)
+
 Machine learning project predicting hotel booking cancellations using Decision Tree and Random Forest classifiers.
-**Language:** Jupyter Notebook · **⭐ Stars:** 0 · **Updated:** 2026-11-27
+Language: Jupyter Notebook · ⭐ Stars: 0 · Updated: 2026-11-27
 
-### [extract-emails-and-phone-numbers](https://github.com/JulianArsh/extract-emails-and-phone-numbers)
+"extract-emails-and-phone-numbers" (https://github.com/JulianArsh/extract-emails-and-phone-numbers)
+
 Python NLP project for extracting, cleaning, analysing, and validating email addresses and phone numbers using regular expressions
-**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
+Language: Jupyter Notebook · ⭐ Stars: 1 · Updated: 2026-11-26
 
-### [Netflix-Movie-Data-Network](https://github.com/JulianArsh/Netflix-Movie-Data-Network)
+"Netflix-Movie-Data-Network" (https://github.com/JulianArsh/Netflix-Movie-Data-Network)
+
 A Python-based network analysis project exploring actor–director collaborations across Netflix titles. Uses Pandas, NetworkX and Matplotlib to uncover recurring partnerships, influential contributors and collaboration patterns across decades.
-**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
+Language: Jupyter Notebook · ⭐ Stars: 1 · Updated: 2026-11-26
 
-### [baseball-strikeout-analysis](https://github.com/JulianArsh/baseball-strikeout-analysis)
+"baseball-strikeout-analysis" (https://github.com/JulianArsh/baseball-strikeout-analysis)
+
 Historical analysis of baseball strikeout trends and San Francisco Giants performance using Python.
-**Language:** Jupyter Notebook · **⭐ Stars:** 1 · **Updated:** 2026-11-26
+Language: Jupyter Notebook · ⭐ Stars: 1 · Updated: 2026-11-26
 
-<!-- PROJECTS:END -->
+<!-- PROJECTS:END -->---
 
----
+⚡ Recent GitHub Activity
 
-## ⚡ Recent GitHub Activity
+<!-- ACTIVITY:START -->- 💻 Pushed 1 commit(s) to "JulianArsh/codecrafters-shell-javascript" (https://github.com/JulianArsh/codecrafters-shell-javascript)
+- 💻 Pushed 1 commit(s) to "JulianArsh/JulianArsh" (https://github.com/JulianArsh/JulianArsh)
+- ✨ Created branch docs/readme-local-usage in "JulianArsh/codecrafters-shell-javascript" (https://github.com/JulianArsh/codecrafters-shell-javascript)
+- 💻 Pushed 1 commit(s) to "JulianArsh/JulianArsh" (https://github.com/JulianArsh/JulianArsh)
+- 💻 Pushed 1 commit(s) to "JulianArsh/JulianArsh" (https://github.com/JulianArsh/JulianArsh)
+- 💻 Pushed 1 commit(s) to "JulianArsh/JulianArsh" (https://github.com/JulianArsh/JulianArsh)
+- 💻 Pushed 1 commit(s) to "JulianArsh/JulianArsh" (https://github.com/JulianArsh/JulianArsh)
+- 💻 Pushed 1 commit(s) to "JulianArsh/JulianArsh" (https://github.com/JulianArsh/JulianArsh)
 
-<!-- ACTIVITY:START -->
+<!-- ACTIVITY:END -->---
 
-- 💻 Pushed 1 commit(s) to [JulianArsh/codecrafters-shell-javascript](https://github.com/JulianArsh/codecrafters-shell-javascript)
-- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
-- ✨ Created branch **docs/readme-local-usage** in [JulianArsh/codecrafters-shell-javascript](https://github.com/JulianArsh/codecrafters-shell-javascript)
-- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
-- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
-- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
-- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
-- 💻 Pushed 1 commit(s) to [JulianArsh/JulianArsh](https://github.com/JulianArsh/JulianArsh)
+💻 Technologies Across My Repositories
 
-<!-- ACTIVITY:END -->
+<!-- TECH:START -->- Jupyter Notebook — 78.7% "████████████████░░░░"
+- Vue — 8.5% "██░░░░░░░░░░░░░░░░░░"
+- TypeScript — 5.4% "█░░░░░░░░░░░░░░░░░░░"
+- PHP — 3.6% "█░░░░░░░░░░░░░░░░░░░"
+- JavaScript — 3.0% "█░░░░░░░░░░░░░░░░░░░"
+- CSS — 0.7% "░░░░░░░░░░░░░░░░░░░░"
+- HTML — 0.1% "░░░░░░░░░░░░░░░░░░░░"
+- Blade — 0.1% "░░░░░░░░░░░░░░░░░░░░"
+- Shell — 0.0% "░░░░░░░░░░░░░░░░░░░░"
+- Procfile — 0.0% "░░░░░░░░░░░░░░░░░░░░"
 
----
+<!-- TECH:END -->---
 
-## 💻 Technologies Across My Repositories
+🤝 Let's Connect
 
-<!-- TECH:START -->
+<div align="center">Interested in collaborating, learning, or building something meaningful?
 
-- **Jupyter Notebook** — 78.7% `████████████████░░░░`
-- **Vue** — 8.5% `██░░░░░░░░░░░░░░░░░░`
-- **TypeScript** — 5.4% `█░░░░░░░░░░░░░░░░░░░`
-- **PHP** — 3.6% `█░░░░░░░░░░░░░░░░░░░`
-- **JavaScript** — 3.0% `█░░░░░░░░░░░░░░░░░░░`
-- **CSS** — 0.7% `░░░░░░░░░░░░░░░░░░░░`
-- **HTML** — 0.1% `░░░░░░░░░░░░░░░░░░░░`
-- **Blade** — 0.1% `░░░░░░░░░░░░░░░░░░░░`
-- **Shell** — 0.0% `░░░░░░░░░░░░░░░░░░░░`
-- **Procfile** — 0.0% `░░░░░░░░░░░░░░░░░░░░`
-
-<!-- TECH:END -->
-
----
-
-## 🎯 Current Focus
-
-- Building modern full-stack applications.
-- Exploring Artificial Intelligence and Machine Learning.
-- Developing data-driven applications.
-- Improving software architecture and problem-solving.
-- Creating projects that solve real-world problems.
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-Interested in collaborating, learning, or building something meaningful?
-
-<a href="https://github.com/JulianArsh">
-  <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" alt="Follow me on GitHub">
-</a>
+<a href="https://github.com/JulianArsh"><img src="https://img.shields.io/badge/FOLLOW_ME_ON_GITHUB-2A160E?style=for-the-badge&logo=github&logoColor=FFF1DF" alt="Follow me on GitHub"></a>
 
 <br><br>
 
-<i>"Building today, learning every day, and creating for tomorrow."</i>
+“Building today, learning every day, and creating for tomorrow.”
 
-### ⭐ Thanks for visiting my profile!
+— Julian Wanjiru
 
+</div><div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160B07,35:3A1D12,70:A86637,100:E3AC69&height=120&section=footer" width="100%" alt="">
 </div>
